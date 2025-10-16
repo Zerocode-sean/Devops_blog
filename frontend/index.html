@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Bootcamp | Learn. Build. Deploy.</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-code-branch"></i>
+                <span>DevOps Bootcamp</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#resources" class="nav-link">Resources</a></li>
+                <li class="nav-item"><a href="#courses" class="nav-link">Courses</a></li>
+                <li class="nav-item"><a href="#community" class="nav-link">Community</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Master DevOps with Our <span class="gradient-text">Modern Bootcamp</span></h1>
+                <p class="hero-description">Join our community of developers and learn cutting-edge DevOps practices. From CI/CD pipelines to cloud infrastructure, we've got you covered.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">Start Learning</button>
+                    <button class="btn btn-secondary">Watch Demo</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Students</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Resources</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Support</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card">
+                    <i class="fab fa-docker"></i>
+                    <span>Docker</span>
+                </div>
+                <div class="floating-card">
+                    <i class="fab fa-aws"></i>
+                    <span>AWS</span>
+                </div>
+                <div class="floating-card">
+                    <i class="fab fa-kubernetes"></i>
+                    <span>Kubernetes</span>
+                </div>
+                <div class="floating-card">
+                    <i class="fab fa-jenkins"></i>
+                    <span>Jenkins</span>
+                </div>
+                <div class="floating-card">
+                    <i class="fab fa-git-alt"></i>
+                    <span>Git</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Our DevOps Bootcamp?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Fast-Track Learning</h3>
+                    <p>Accelerate your DevOps journey with our structured, hands-on curriculum designed for rapid skill development.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Community Driven</h3>
+                    <p>Join a vibrant community of DevOps enthusiasts, share knowledge, and collaborate on real-world projects.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Industry Tools</h3>
+                    <p>Master the latest DevOps tools and technologies used by top companies worldwide.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Certification Ready</h3>
+                    <p>Prepare for industry-recognized certifications with our comprehensive study materials and practice tests.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="resources">
+        <div class="container">
+            <h2 class="section-title">Latest DevOps Resources</h2>
+            <div class="resource-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="tutorial">Tutorials</button>
+                <button class="filter-btn" data-filter="guide">Guides</button>
+                <button class="filter-btn" data-filter="tool">Tools</button>
+            </div>
+            <div class="resources-grid" id="resources-grid">
+                <!-- Resources will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses">
+        <div class="container">
+            <h2 class="section-title">Popular Courses</h2>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-image">
+                        <i class="fab fa-docker"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>Docker Fundamentals</h3>
+                        <p>Learn containerization from scratch with hands-on Docker projects.</p>
+                        <div class="course-meta">
+                            <span class="course-level">Beginner</span>
+                            <span class="course-duration">8 hours</span>
+                        </div>
+                        <button class="btn btn-outline">Start Course</button>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image">
+                        <i class="fab fa-aws"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>AWS Cloud Practitioner</h3>
+                        <p>Master AWS fundamentals and prepare for the Cloud Practitioner certification.</p>
+                        <div class="course-meta">
+                            <span class="course-level">Intermediate</span>
+                            <span class="course-duration">12 hours</span>
+                        </div>
+                        <button class="btn btn-outline">Start Course</button>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-image">
+                        <i class="fas fa-infinity"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>CI/CD Pipeline Mastery</h3>
+                        <p>Build robust continuous integration and deployment pipelines.</p>
+                        <div class="course-meta">
+                            <span class="course-level">Advanced</span>
+                            <span class="course-duration">16 hours</span>
+                        </div>
+                        <button class="btn btn-outline">Start Course</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section id="community" class="community">
+        <div class="container">
+            <div class="community-content">
+                <h2 class="section-title">Join Our DevOps Community</h2>
+                <p class="community-description">Connect with fellow DevOps practitioners, share your projects, and get help from experts.</p>
+                <div class="community-stats">
+                    <div class="community-stat">
+                        <i class="fas fa-users"></i>
+                        <span>1,000+ Members</span>
+                    </div>
+                    <div class="community-stat">
+                        <i class="fas fa-comments"></i>
+                        <span>500+ Discussions</span>
+                    </div>
+                    <div class="community-stat">
+                        <i class="fas fa-project-diagram"></i>
+                        <span>100+ Projects</span>
+                    </div>
+                </div>
+                <button class="btn btn-primary">Join Community</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-code-branch"></i>
+                        <span>DevOps Bootcamp</span>
+                    </div>
+                    <p>Empowering the next generation of DevOps engineers with cutting-edge resources and community support.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#resources">Resources</a></li>
+                        <li><a href="#courses">Courses</a></li>
+                        <li><a href="#community">Community</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Stay updated with the latest DevOps trends and resources.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DevOps Bootcamp. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
